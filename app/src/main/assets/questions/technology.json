@@ -1,0 +1,245 @@
+{
+  "categoryId": "technology",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Who is credited as a co-founder of Apple Inc.?",
+      "options": [
+        "Bill Gates",
+        "Steve Jobs",
+        "Jeff Bezos",
+        "Elon Musk"
+      ],
+      "correctIndex": 1,
+      "explanation": "Steve Jobs co-founded Apple with Steve Wozniak in 1976."
+    },
+    {
+      "id": 2,
+      "text": "What does 'CPU' stand for?",
+      "options": [
+        "Central Process Unit",
+        "Central Processing Unit",
+        "Computer Personal Unit",
+        "Central Processor Utility"
+      ],
+      "correctIndex": 1,
+      "explanation": "The CPU is the primary component that executes instructions."
+    },
+    {
+      "id": 3,
+      "text": "Which company developed the Android operating system?",
+      "options": [
+        "Apple",
+        "Microsoft",
+        "Google",
+        "Samsung"
+      ],
+      "correctIndex": 2,
+      "explanation": "Google developed and maintains the Android OS."
+    },
+    {
+      "id": 4,
+      "text": "What does 'HTTP' stand for?",
+      "options": [
+        "HyperText Transfer Protocol",
+        "High Transfer Text Protocol",
+        "HyperText Type Protocol",
+        "Host Transfer Text Protocol"
+      ],
+      "correctIndex": 0,
+      "explanation": "HTTP is the foundational protocol for transferring web data."
+    },
+    {
+      "id": 5,
+      "text": "What year was the first iPhone released?",
+      "options": [
+        "2005",
+        "2007",
+        "2009",
+        "2011"
+      ],
+      "correctIndex": 1,
+      "explanation": "Apple released the original iPhone in June 2007."
+    },
+    {
+      "id": 6,
+      "text": "Which company created the ChatGPT AI model?",
+      "options": [
+        "Google",
+        "Meta",
+        "OpenAI",
+        "Microsoft"
+      ],
+      "correctIndex": 2,
+      "explanation": "OpenAI developed and released ChatGPT."
+    },
+    {
+      "id": 7,
+      "text": "What does 'RAM' stand for?",
+      "options": [
+        "Read Access Memory",
+        "Random Access Memory",
+        "Rapid Access Memory",
+        "Run Access Module"
+      ],
+      "correctIndex": 1,
+      "explanation": "RAM temporarily stores data that a computer is actively using."
+    },
+    {
+      "id": 8,
+      "text": "Which programming language is primarily used for iOS app development today?",
+      "options": [
+        "Java",
+        "Swift",
+        "Kotlin",
+        "Python"
+      ],
+      "correctIndex": 1,
+      "explanation": "Swift is Apple's modern language for iOS and macOS development."
+    },
+    {
+      "id": 9,
+      "text": "What does 'URL' stand for?",
+      "options": [
+        "Uniform Resource Locator",
+        "Universal Resource Link",
+        "Uniform Reference Locator",
+        "United Resource Locator"
+      ],
+      "correctIndex": 0,
+      "explanation": "A URL specifies the address of a resource on the internet."
+    },
+    {
+      "id": 10,
+      "text": "Which social media platform is symbolized by a blue bird historically?",
+      "options": [
+        "Facebook",
+        "Twitter (X)",
+        "Instagram",
+        "LinkedIn"
+      ],
+      "correctIndex": 1,
+      "explanation": "Twitter, now rebranded as X, historically used a blue bird logo."
+    },
+    {
+      "id": 11,
+      "text": "What is the term for software that is malicious and harms devices?",
+      "options": [
+        "Firmware",
+        "Malware",
+        "Shareware",
+        "Middleware"
+      ],
+      "correctIndex": 1,
+      "explanation": "Malware refers to any software designed to cause damage or unauthorized access."
+    },
+    {
+      "id": 12,
+      "text": "Which company manufactures the Galaxy series of smartphones?",
+      "options": [
+        "Sony",
+        "Samsung",
+        "LG",
+        "Huawei"
+      ],
+      "correctIndex": 1,
+      "explanation": "Samsung produces the Galaxy line of smartphones."
+    },
+    {
+      "id": 13,
+      "text": "What does 'AI' stand for?",
+      "options": [
+        "Automated Interface",
+        "Artificial Intelligence",
+        "Applied Informatics",
+        "Advanced Integration"
+      ],
+      "correctIndex": 1,
+      "explanation": "AI refers to machines simulating human intelligence."
+    },
+    {
+      "id": 14,
+      "text": "Which company created the Windows operating system?",
+      "options": [
+        "Apple",
+        "IBM",
+        "Microsoft",
+        "Google"
+      ],
+      "correctIndex": 2,
+      "explanation": "Microsoft has developed Windows since 1985."
+    },
+    {
+      "id": 15,
+      "text": "What is the name of Elon Musk's electric car company?",
+      "options": [
+        "SpaceX",
+        "Neuralink",
+        "Tesla",
+        "The Boring Company"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tesla, Inc. produces electric vehicles and clean energy products."
+    },
+    {
+      "id": 16,
+      "text": "Which protocol secures data transfer with encryption, denoted by 'S' in HTTPS?",
+      "options": [
+        "Secure",
+        "Speed",
+        "System",
+        "Server"
+      ],
+      "correctIndex": 0,
+      "explanation": "The 'S' in HTTPS stands for Secure, referring to SSL/TLS encryption."
+    },
+    {
+      "id": 17,
+      "text": "What does 'GPU' primarily accelerate?",
+      "options": [
+        "Network traffic",
+        "Graphics rendering",
+        "Audio playback",
+        "File compression"
+      ],
+      "correctIndex": 1,
+      "explanation": "GPUs are optimized for parallel processing tasks like rendering graphics."
+    },
+    {
+      "id": 18,
+      "text": "Which company owns the Instagram platform?",
+      "options": [
+        "Google",
+        "Meta",
+        "Twitter",
+        "Snap Inc."
+      ],
+      "correctIndex": 1,
+      "explanation": "Meta (formerly Facebook) owns Instagram."
+    },
+    {
+      "id": 19,
+      "text": "What is the term for storing and accessing data over the internet instead of a local drive?",
+      "options": [
+        "Cloud computing",
+        "Edge computing",
+        "Grid computing",
+        "Local hosting"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cloud computing delivers computing services over the internet."
+    },
+    {
+      "id": 20,
+      "text": "Which company introduced the first widely used graphical web browser, Netscape?",
+      "options": [
+        "Netscape Communications",
+        "Microsoft",
+        "Apple",
+        "AOL"
+      ],
+      "correctIndex": 0,
+      "explanation": "Netscape Communications launched Netscape Navigator in 1994."
+    }
+  ]
+}

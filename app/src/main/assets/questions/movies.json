@@ -1,0 +1,245 @@
+{
+  "categoryId": "movies",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Which movie won the Academy Award for Best Picture in 1994?",
+      "options": [
+        "Pulp Fiction",
+        "Forrest Gump",
+        "The Shawshank Redemption",
+        "The Lion King"
+      ],
+      "correctIndex": 1,
+      "explanation": "Forrest Gump won Best Picture at the 67th Academy Awards."
+    },
+    {
+      "id": 2,
+      "text": "Who directed the movie 'Jaws'?",
+      "options": [
+        "George Lucas",
+        "Steven Spielberg",
+        "James Cameron",
+        "Martin Scorsese"
+      ],
+      "correctIndex": 1,
+      "explanation": "Steven Spielberg directed Jaws, released in 1975."
+    },
+    {
+      "id": 3,
+      "text": "Which franchise features the character Harry Potter?",
+      "options": [
+        "Marvel",
+        "DC",
+        "Harry Potter",
+        "Star Wars"
+      ],
+      "correctIndex": 2,
+      "explanation": "Harry Potter is based on J.K. Rowling's novels."
+    },
+    {
+      "id": 4,
+      "text": "Who played the character Jack Dawson in 'Titanic'?",
+      "options": [
+        "Brad Pitt",
+        "Leonardo DiCaprio",
+        "Matt Damon",
+        "Tom Cruise"
+      ],
+      "correctIndex": 1,
+      "explanation": "Leonardo DiCaprio starred as Jack Dawson in Titanic (1997)."
+    },
+    {
+      "id": 5,
+      "text": "Which studio produces the Toy Story film series?",
+      "options": [
+        "DreamWorks",
+        "Pixar",
+        "Illumination",
+        "Warner Bros"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pixar Animation Studios created the Toy Story franchise."
+    },
+    {
+      "id": 6,
+      "text": "Which movie features the quote 'May the Force be with you'?",
+      "options": [
+        "Star Trek",
+        "Star Wars",
+        "Guardians of the Galaxy",
+        "Dune"
+      ],
+      "correctIndex": 1,
+      "explanation": "This iconic line comes from the Star Wars saga."
+    },
+    {
+      "id": 7,
+      "text": "Who directed the movie 'Inception'?",
+      "options": [
+        "Christopher Nolan",
+        "Denis Villeneuve",
+        "Ridley Scott",
+        "David Fincher"
+      ],
+      "correctIndex": 0,
+      "explanation": "Christopher Nolan wrote and directed Inception, released in 2010."
+    },
+    {
+      "id": 8,
+      "text": "Which animated movie features a clownfish searching for his son?",
+      "options": [
+        "Finding Nemo",
+        "Shark Tale",
+        "Moana",
+        "The Little Mermaid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Finding Nemo follows Marlin searching for his son Nemo."
+    },
+    {
+      "id": 9,
+      "text": "Which actor played the Joker in 'The Dark Knight'?",
+      "options": [
+        "Jared Leto",
+        "Joaquin Phoenix",
+        "Heath Ledger",
+        "Jack Nicholson"
+      ],
+      "correctIndex": 2,
+      "explanation": "Heath Ledger's portrayal won a posthumous Academy Award."
+    },
+    {
+      "id": 10,
+      "text": "What is the highest-grossing film of all time (unadjusted for inflation) as of 2024?",
+      "options": [
+        "Avengers: Endgame",
+        "Avatar",
+        "Titanic",
+        "Star Wars: The Force Awakens"
+      ],
+      "correctIndex": 1,
+      "explanation": "Avatar (2009) holds the record for worldwide box office earnings."
+    },
+    {
+      "id": 11,
+      "text": "Which movie is set in the fictional city of Gotham?",
+      "options": [
+        "Superman",
+        "Batman",
+        "Spider-Man",
+        "The Flash"
+      ],
+      "correctIndex": 1,
+      "explanation": "Batman films are set in the fictional Gotham City."
+    },
+    {
+      "id": 12,
+      "text": "Who composed the film score for 'Star Wars'?",
+      "options": [
+        "Hans Zimmer",
+        "John Williams",
+        "Alan Silvestri",
+        "James Horner"
+      ],
+      "correctIndex": 1,
+      "explanation": "John Williams composed the iconic Star Wars score."
+    },
+    {
+      "id": 13,
+      "text": "Which movie won Best Picture at the 2020 Oscars?",
+      "options": [
+        "1917",
+        "Joker",
+        "Parasite",
+        "Once Upon a Time in Hollywood"
+      ],
+      "correctIndex": 2,
+      "explanation": "Parasite made history as the first non-English film to win Best Picture."
+    },
+    {
+      "id": 14,
+      "text": "Which actress played Hermione Granger in the Harry Potter films?",
+      "options": [
+        "Bonnie Wright",
+        "Emma Watson",
+        "Evanna Lynch",
+        "Katie Leung"
+      ],
+      "correctIndex": 1,
+      "explanation": "Emma Watson portrayed Hermione Granger throughout the series."
+    },
+    {
+      "id": 15,
+      "text": "What is the name of the ship in 'Titanic'?",
+      "options": [
+        "RMS Titanic",
+        "HMS Britannic",
+        "SS Olympic",
+        "RMS Queen Mary"
+      ],
+      "correctIndex": 0,
+      "explanation": "The film depicts the sinking of the RMS Titanic in 1912."
+    },
+    {
+      "id": 16,
+      "text": "Which director is known for 'Pulp Fiction' and 'Kill Bill'?",
+      "options": [
+        "Quentin Tarantino",
+        "Guy Ritchie",
+        "Robert Rodriguez",
+        "Sam Raimi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quentin Tarantino directed both Pulp Fiction and Kill Bill."
+    },
+    {
+      "id": 17,
+      "text": "Which Marvel movie introduced the character Iron Man?",
+      "options": [
+        "The Avengers",
+        "Iron Man",
+        "Captain America: The First Avenger",
+        "Thor"
+      ],
+      "correctIndex": 1,
+      "explanation": "Iron Man (2008) launched the Marvel Cinematic Universe."
+    },
+    {
+      "id": 18,
+      "text": "What animated studio created 'Shrek'?",
+      "options": [
+        "Pixar",
+        "DreamWorks",
+        "Blue Sky Studios",
+        "Illumination"
+      ],
+      "correctIndex": 1,
+      "explanation": "DreamWorks Animation produced the Shrek franchise."
+    },
+    {
+      "id": 19,
+      "text": "Which film features a hobbit named Frodo Baggins?",
+      "options": [
+        "The Chronicles of Narnia",
+        "The Lord of the Rings",
+        "Harry Potter",
+        "Eragon"
+      ],
+      "correctIndex": 1,
+      "explanation": "Frodo Baggins is the protagonist of The Lord of the Rings."
+    },
+    {
+      "id": 20,
+      "text": "Who played the lead role in 'The Matrix'?",
+      "options": [
+        "Brad Pitt",
+        "Keanu Reeves",
+        "Will Smith",
+        "Tom Hanks"
+      ],
+      "correctIndex": 1,
+      "explanation": "Keanu Reeves starred as Neo in The Matrix."
+    }
+  ]
+}

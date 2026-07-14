@@ -1,0 +1,245 @@
+{
+  "categoryId": "history",
+  "questions": [
+    {
+      "id": 1,
+      "text": "In which year did World War II end?",
+      "options": [
+        "1943",
+        "1944",
+        "1945",
+        "1946"
+      ],
+      "correctIndex": 2,
+      "explanation": "World War II ended in 1945 with the surrender of Japan and Germany."
+    },
+    {
+      "id": 2,
+      "text": "Who was the first President of the United States?",
+      "options": [
+        "Thomas Jefferson",
+        "George Washington",
+        "John Adams",
+        "Abraham Lincoln"
+      ],
+      "correctIndex": 1,
+      "explanation": "George Washington served as the first U.S. President from 1789 to 1797."
+    },
+    {
+      "id": 3,
+      "text": "Which ancient civilization built the pyramids of Giza?",
+      "options": [
+        "Romans",
+        "Greeks",
+        "Egyptians",
+        "Mesopotamians"
+      ],
+      "correctIndex": 2,
+      "explanation": "The ancient Egyptians constructed the pyramids as royal tombs."
+    },
+    {
+      "id": 4,
+      "text": "In what year did the Berlin Wall fall?",
+      "options": [
+        "1985",
+        "1987",
+        "1989",
+        "1991"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Berlin Wall fell in November 1989, symbolizing the end of the Cold War divide."
+    },
+    {
+      "id": 5,
+      "text": "Who wrote the Declaration of Independence?",
+      "options": [
+        "Benjamin Franklin",
+        "Thomas Jefferson",
+        "James Madison",
+        "Alexander Hamilton"
+      ],
+      "correctIndex": 1,
+      "explanation": "Thomas Jefferson was the primary author of the 1776 document."
+    },
+    {
+      "id": 6,
+      "text": "Which empire was ruled by Julius Caesar?",
+      "options": [
+        "Greek Empire",
+        "Roman Empire",
+        "Persian Empire",
+        "Ottoman Empire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Julius Caesar was a general and statesman of the Roman Republic."
+    },
+    {
+      "id": 7,
+      "text": "What event triggered the start of World War I?",
+      "options": [
+        "Bombing of Pearl Harbor",
+        "Assassination of Archduke Franz Ferdinand",
+        "Invasion of Poland",
+        "Russian Revolution"
+      ],
+      "correctIndex": 1,
+      "explanation": "The assassination in Sarajevo in 1914 triggered the war."
+    },
+    {
+      "id": 8,
+      "text": "Which country gifted the Statue of Liberty to the United States?",
+      "options": [
+        "Britain",
+        "Spain",
+        "France",
+        "Italy"
+      ],
+      "correctIndex": 2,
+      "explanation": "France gifted the statue in 1886 to commemorate American independence."
+    },
+    {
+      "id": 9,
+      "text": "Who was known as the 'Maid of Orl\u00e9ans'?",
+      "options": [
+        "Marie Antoinette",
+        "Joan of Arc",
+        "Catherine the Great",
+        "Eleanor of Aquitaine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Joan of Arc led French forces during the Hundred Years' War."
+    },
+    {
+      "id": 10,
+      "text": "Which wall divided East and West Germany during the Cold War?",
+      "options": [
+        "Great Wall",
+        "Berlin Wall",
+        "Hadrian's Wall",
+        "Atlantic Wall"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Berlin Wall separated East and West Berlin from 1961 to 1989."
+    },
+    {
+      "id": 11,
+      "text": "In which year did the Titanic sink?",
+      "options": [
+        "1905",
+        "1912",
+        "1918",
+        "1923"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Titanic sank on its maiden voyage in April 1912."
+    },
+    {
+      "id": 12,
+      "text": "Who was the leader of Nazi Germany during World War II?",
+      "options": [
+        "Joseph Stalin",
+        "Benito Mussolini",
+        "Adolf Hitler",
+        "Hideki Tojo"
+      ],
+      "correctIndex": 2,
+      "explanation": "Adolf Hitler led Nazi Germany from 1933 to 1945."
+    },
+    {
+      "id": 13,
+      "text": "Which document, signed in 1215, limited the power of English kings?",
+      "options": [
+        "Bill of Rights",
+        "Magna Carta",
+        "Treaty of Versailles",
+        "Declaration of Rights"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Magna Carta established early limits on royal authority in England."
+    },
+    {
+      "id": 14,
+      "text": "Which explorer is credited with reaching the Americas in 1492?",
+      "options": [
+        "Vasco da Gama",
+        "Ferdinand Magellan",
+        "Christopher Columbus",
+        "Marco Polo"
+      ],
+      "correctIndex": 2,
+      "explanation": "Columbus's 1492 voyage led to European awareness of the Americas."
+    },
+    {
+      "id": 15,
+      "text": "What ancient wonder was located in Alexandria, Egypt?",
+      "options": [
+        "Colossus of Rhodes",
+        "Lighthouse of Alexandria",
+        "Hanging Gardens",
+        "Temple of Artemis"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Lighthouse of Alexandria was one of the Seven Wonders of the Ancient World."
+    },
+    {
+      "id": 16,
+      "text": "Which revolution began in France in 1789?",
+      "options": [
+        "Industrial Revolution",
+        "French Revolution",
+        "Russian Revolution",
+        "American Revolution"
+      ],
+      "correctIndex": 1,
+      "explanation": "The French Revolution overthrew the monarchy and reshaped French society."
+    },
+    {
+      "id": 17,
+      "text": "Who was the British Prime Minister during most of World War II?",
+      "options": [
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Clement Attlee",
+        "Anthony Eden"
+      ],
+      "correctIndex": 1,
+      "explanation": "Winston Churchill led Britain through most of WWII as Prime Minister."
+    },
+    {
+      "id": 18,
+      "text": "Which ancient civilization developed the earliest known writing system, cuneiform?",
+      "options": [
+        "Egyptians",
+        "Sumerians",
+        "Greeks",
+        "Chinese"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Sumerians of Mesopotamia developed cuneiform script."
+    },
+    {
+      "id": 19,
+      "text": "Which country was the first to grant women the right to vote nationally?",
+      "options": [
+        "United States",
+        "United Kingdom",
+        "New Zealand",
+        "France"
+      ],
+      "correctIndex": 2,
+      "explanation": "New Zealand became the first self-governing country to grant women suffrage in 1893."
+    },
+    {
+      "id": 20,
+      "text": "What was the name of the ship that carried the Pilgrims to America in 1620?",
+      "options": [
+        "Mayflower",
+        "Santa Maria",
+        "Endeavour",
+        "Beagle"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Mayflower carried English Pilgrims to Plymouth in 1620."
+    }
+  ]
+}

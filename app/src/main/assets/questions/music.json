@@ -1,0 +1,245 @@
+{
+  "categoryId": "music",
+  "questions": [
+    {
+      "id": 1,
+      "text": "How many strings does a standard guitar have?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "A standard acoustic or electric guitar has six strings."
+    },
+    {
+      "id": 2,
+      "text": "Which composer wrote the 'Ninth Symphony' while nearly deaf?",
+      "options": [
+        "Mozart",
+        "Beethoven",
+        "Bach",
+        "Chopin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Beethoven composed his Ninth Symphony despite significant hearing loss."
+    },
+    {
+      "id": 3,
+      "text": "What is the term for a piece of music's speed?",
+      "options": [
+        "Pitch",
+        "Tempo",
+        "Timbre",
+        "Dynamics"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tempo refers to how fast or slow a piece of music is played."
+    },
+    {
+      "id": 4,
+      "text": "Which band released the album 'Abbey Road'?",
+      "options": [
+        "The Rolling Stones",
+        "The Beatles",
+        "Led Zeppelin",
+        "Pink Floyd"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Beatles released Abbey Road in 1969."
+    },
+    {
+      "id": 5,
+      "text": "How many keys are on a standard piano?",
+      "options": [
+        "76",
+        "88",
+        "92",
+        "100"
+      ],
+      "correctIndex": 1,
+      "explanation": "A standard piano has 88 keys."
+    },
+    {
+      "id": 6,
+      "text": "Which instrument is Yo-Yo Ma famous for playing?",
+      "options": [
+        "Violin",
+        "Piano",
+        "Cello",
+        "Flute"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yo-Yo Ma is a world-renowned cellist."
+    },
+    {
+      "id": 7,
+      "text": "What genre of music originated in New Orleans in the early 20th century?",
+      "options": [
+        "Reggae",
+        "Jazz",
+        "Country",
+        "Blues"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jazz emerged from New Orleans around the early 1900s."
+    },
+    {
+      "id": 8,
+      "text": "Which pop star is known as the 'King of Pop'?",
+      "options": [
+        "Prince",
+        "Elvis Presley",
+        "Michael Jackson",
+        "Stevie Wonder"
+      ],
+      "correctIndex": 2,
+      "explanation": "Michael Jackson earned the nickname 'King of Pop'."
+    },
+    {
+      "id": 9,
+      "text": "What does 'a cappella' mean in music?",
+      "options": [
+        "With instruments",
+        "Without instrumental accompaniment",
+        "In a fast tempo",
+        "In a minor key"
+      ],
+      "correctIndex": 1,
+      "explanation": "A cappella refers to singing without instrumental backing."
+    },
+    {
+      "id": 10,
+      "text": "Which classical composer wrote 'The Four Seasons'?",
+      "options": [
+        "Vivaldi",
+        "Handel",
+        "Bach",
+        "Haydn"
+      ],
+      "correctIndex": 0,
+      "explanation": "Antonio Vivaldi composed The Four Seasons violin concertos."
+    },
+    {
+      "id": 11,
+      "text": "What is the highest female singing voice classification?",
+      "options": [
+        "Alto",
+        "Soprano",
+        "Mezzo-soprano",
+        "Contralto"
+      ],
+      "correctIndex": 1,
+      "explanation": "Soprano is the highest common female vocal range."
+    },
+    {
+      "id": 12,
+      "text": "Which artist is known for the album 'Thriller'?",
+      "options": [
+        "Prince",
+        "Michael Jackson",
+        "Whitney Houston",
+        "George Michael"
+      ],
+      "correctIndex": 1,
+      "explanation": "Michael Jackson's Thriller is one of the best-selling albums ever."
+    },
+    {
+      "id": 13,
+      "text": "What musical symbol raises a note by a half step?",
+      "options": [
+        "Flat",
+        "Sharp",
+        "Natural",
+        "Rest"
+      ],
+      "correctIndex": 1,
+      "explanation": "A sharp symbol raises a note's pitch by a semitone."
+    },
+    {
+      "id": 14,
+      "text": "Which streaming platform popularized playlists and became a major music industry force?",
+      "options": [
+        "Spotify",
+        "Napster",
+        "LimeWire",
+        "Winamp"
+      ],
+      "correctIndex": 0,
+      "explanation": "Spotify is one of the largest music streaming platforms globally."
+    },
+    {
+      "id": 15,
+      "text": "What is the term for singing two or more notes simultaneously in harmony?",
+      "options": [
+        "Unison",
+        "Chord",
+        "Solo",
+        "Rest"
+      ],
+      "correctIndex": 1,
+      "explanation": "A chord is a group of notes played together harmoniously."
+    },
+    {
+      "id": 16,
+      "text": "Which British band is known for the song 'Bohemian Rhapsody'?",
+      "options": [
+        "The Who",
+        "Queen",
+        "Genesis",
+        "Deep Purple"
+      ],
+      "correctIndex": 1,
+      "explanation": "Queen released Bohemian Rhapsody in 1975."
+    },
+    {
+      "id": 17,
+      "text": "What woodwind instrument is known for its deep, rich tone and double reed?",
+      "options": [
+        "Clarinet",
+        "Bassoon",
+        "Flute",
+        "Saxophone"
+      ],
+      "correctIndex": 1,
+      "explanation": "The bassoon uses a double reed and produces low, rich tones."
+    },
+    {
+      "id": 18,
+      "text": "Which country is the birthplace of reggae music?",
+      "options": [
+        "Cuba",
+        "Jamaica",
+        "Brazil",
+        "Trinidad and Tobago"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reggae music originated in Jamaica in the late 1960s."
+    },
+    {
+      "id": 19,
+      "text": "What term describes music played without a fixed steady beat?",
+      "options": [
+        "Rubato",
+        "Staccato",
+        "Legato",
+        "Forte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rubato allows tempo to flex expressively rather than staying strict."
+    },
+    {
+      "id": 20,
+      "text": "Which instrument family does the trumpet belong to?",
+      "options": [
+        "Woodwind",
+        "Brass",
+        "Percussion",
+        "String"
+      ],
+      "correctIndex": 1,
+      "explanation": "The trumpet is a brass instrument."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "categoryId": "programming",
+  "questions": [
+    {
+      "id": 1,
+      "text": "What does 'HTML' stand for?",
+      "options": [
+        "HyperText Markup Language",
+        "HighText Machine Language",
+        "HyperTransfer Markup Language",
+        "Home Tool Markup Language"
+      ],
+      "correctIndex": 0,
+      "explanation": "HTML structures content on the web."
+    },
+    {
+      "id": 2,
+      "text": "Which language is primarily used for styling web pages?",
+      "options": [
+        "JavaScript",
+        "CSS",
+        "Python",
+        "SQL"
+      ],
+      "correctIndex": 1,
+      "explanation": "CSS (Cascading Style Sheets) controls the visual presentation of HTML."
+    },
+    {
+      "id": 3,
+      "text": "What data structure uses LIFO (Last In, First Out) order?",
+      "options": [
+        "Queue",
+        "Stack",
+        "Array",
+        "Linked list"
+      ],
+      "correctIndex": 1,
+      "explanation": "A stack removes the most recently added element first."
+    },
+    {
+      "id": 4,
+      "text": "Which symbol is used for single-line comments in Kotlin?",
+      "options": [
+        "#",
+        "//",
+        "/* */",
+        "--"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kotlin uses // for single-line comments, like Java and C++."
+    },
+    {
+      "id": 5,
+      "text": "What does 'API' stand for?",
+      "options": [
+        "Application Programming Interface",
+        "Advanced Program Integration",
+        "Automated Process Interface",
+        "Application Process Index"
+      ],
+      "correctIndex": 0,
+      "explanation": "An API defines how software components communicate."
+    },
+    {
+      "id": 6,
+      "text": "Which of these is NOT a programming paradigm?",
+      "options": [
+        "Object-oriented",
+        "Functional",
+        "Procedural",
+        "Alphabetical"
+      ],
+      "correctIndex": 3,
+      "explanation": "Alphabetical is not a recognized programming paradigm."
+    },
+    {
+      "id": 7,
+      "text": "What is the time complexity of binary search in the worst case?",
+      "options": [
+        "O(n)",
+        "O(n^2)",
+        "O(log n)",
+        "O(1)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Binary search halves the search space each step, giving O(log n)."
+    },
+    {
+      "id": 8,
+      "text": "Which company developed the Kotlin programming language?",
+      "options": [
+        "Google",
+        "JetBrains",
+        "Oracle",
+        "Microsoft"
+      ],
+      "correctIndex": 1,
+      "explanation": "JetBrains created Kotlin, first released in 2011."
+    },
+    {
+      "id": 9,
+      "text": "What does 'SQL' stand for?",
+      "options": [
+        "Structured Query Language",
+        "Sequential Query Logic",
+        "Simple Query Language",
+        "Structured Question Language"
+      ],
+      "correctIndex": 0,
+      "explanation": "SQL is used to manage and query relational databases."
+    },
+    {
+      "id": 10,
+      "text": "Which keyword declares an immutable variable in Kotlin?",
+      "options": [
+        "var",
+        "let",
+        "val",
+        "const"
+      ],
+      "correctIndex": 2,
+      "explanation": "'val' declares a read-only (immutable) variable in Kotlin."
+    },
+    {
+      "id": 11,
+      "text": "What does 'OOP' stand for?",
+      "options": [
+        "Object-Oriented Programming",
+        "Ordered Object Protocol",
+        "Open Operation Process",
+        "Object Operation Programming"
+      ],
+      "correctIndex": 0,
+      "explanation": "OOP organizes code around objects and classes."
+    },
+    {
+      "id": 12,
+      "text": "Which data structure uses FIFO (First In, First Out) order?",
+      "options": [
+        "Stack",
+        "Queue",
+        "Tree",
+        "Graph"
+      ],
+      "correctIndex": 1,
+      "explanation": "A queue processes elements in the order they were added."
+    },
+    {
+      "id": 13,
+      "text": "What is Git primarily used for?",
+      "options": [
+        "Compiling code",
+        "Version control",
+        "UI design",
+        "Database management"
+      ],
+      "correctIndex": 1,
+      "explanation": "Git tracks changes in source code during software development."
+    },
+    {
+      "id": 14,
+      "text": "Which of these is a NoSQL database?",
+      "options": [
+        "MySQL",
+        "PostgreSQL",
+        "MongoDB",
+        "SQLite"
+      ],
+      "correctIndex": 2,
+      "explanation": "MongoDB is a document-oriented NoSQL database."
+    },
+    {
+      "id": 15,
+      "text": "What does 'JSON' stand for?",
+      "options": [
+        "JavaScript Object Notation",
+        "Java Standard Object Notation",
+        "JavaScript Oriented Network",
+        "Joint Syntax Object Notation"
+      ],
+      "correctIndex": 0,
+      "explanation": "JSON is a lightweight data-interchange format."
+    },
+    {
+      "id": 16,
+      "text": "Which sorting algorithm has an average time complexity of O(n log n)?",
+      "options": [
+        "Bubble sort",
+        "Merge sort",
+        "Selection sort",
+        "Insertion sort"
+      ],
+      "correctIndex": 1,
+      "explanation": "Merge sort consistently runs in O(n log n) time."
+    },
+    {
+      "id": 17,
+      "text": "What is the purpose of a 'null' or 'None' value in programming?",
+      "options": [
+        "Represents an error",
+        "Represents the absence of a value",
+        "Represents zero",
+        "Represents an empty string"
+      ],
+      "correctIndex": 1,
+      "explanation": "Null/None indicates that a variable has no assigned value."
+    },
+    {
+      "id": 18,
+      "text": "Which framework is used for building native Android UIs declaratively in Kotlin?",
+      "options": [
+        "React Native",
+        "Jetpack Compose",
+        "Flutter",
+        "SwiftUI"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jetpack Compose is Android's modern declarative UI toolkit."
+    },
+    {
+      "id": 19,
+      "text": "What does 'IDE' stand for?",
+      "options": [
+        "Integrated Development Environment",
+        "Internal Design Editor",
+        "Interactive Data Engine",
+        "Integrated Debugging Engine"
+      ],
+      "correctIndex": 0,
+      "explanation": "An IDE combines tools like an editor, compiler, and debugger."
+    },
+    {
+      "id": 20,
+      "text": "Which HTTP method is typically used to retrieve data from a server?",
+      "options": [
+        "POST",
+        "GET",
+        "DELETE",
+        "PUT"
+      ],
+      "correctIndex": 1,
+      "explanation": "GET requests retrieve data without modifying server state."
+    }
+  ]
+}

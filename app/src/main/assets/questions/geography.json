@@ -1,0 +1,245 @@
+{
+  "categoryId": "geography",
+  "questions": [
+    {
+      "id": 1,
+      "text": "What is the largest continent by area?",
+      "options": [
+        "Africa",
+        "Asia",
+        "North America",
+        "Europe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Asia is the largest continent, covering about 30% of Earth's land area."
+    },
+    {
+      "id": 2,
+      "text": "Which river is the longest in the world?",
+      "options": [
+        "Amazon River",
+        "Nile River",
+        "Yangtze River",
+        "Mississippi River"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Nile River is traditionally considered the longest river at about 6,650 km."
+    },
+    {
+      "id": 3,
+      "text": "What is the capital city of Japan?",
+      "options": [
+        "Osaka",
+        "Kyoto",
+        "Tokyo",
+        "Yokohama"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tokyo has been Japan's capital since 1868."
+    },
+    {
+      "id": 4,
+      "text": "Which desert is the largest hot desert in the world?",
+      "options": [
+        "Gobi Desert",
+        "Sahara Desert",
+        "Kalahari Desert",
+        "Arabian Desert"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Sahara Desert spans much of North Africa."
+    },
+    {
+      "id": 5,
+      "text": "Which country has the largest population in the world as of the mid-2020s?",
+      "options": [
+        "China",
+        "United States",
+        "India",
+        "Indonesia"
+      ],
+      "correctIndex": 2,
+      "explanation": "India surpassed China as the world's most populous country around 2023."
+    },
+    {
+      "id": 6,
+      "text": "What is the smallest country in the world by area?",
+      "options": [
+        "Monaco",
+        "San Marino",
+        "Vatican City",
+        "Liechtenstein"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vatican City covers approximately 0.49 square kilometers."
+    },
+    {
+      "id": 7,
+      "text": "Which mountain is the tallest above sea level in the world?",
+      "options": [
+        "K2",
+        "Mount Kilimanjaro",
+        "Mount Everest",
+        "Denali"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mount Everest stands at 8,849 meters above sea level."
+    },
+    {
+      "id": 8,
+      "text": "Which ocean is the largest by surface area?",
+      "options": [
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Arctic Ocean",
+        "Pacific Ocean"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Pacific Ocean covers about a third of Earth's surface."
+    },
+    {
+      "id": 9,
+      "text": "Which country is known as the Land of the Rising Sun?",
+      "options": [
+        "China",
+        "Japan",
+        "South Korea",
+        "Thailand"
+      ],
+      "correctIndex": 1,
+      "explanation": "Japan is nicknamed the Land of the Rising Sun."
+    },
+    {
+      "id": 10,
+      "text": "What is the capital of Australia?",
+      "options": [
+        "Sydney",
+        "Melbourne",
+        "Canberra",
+        "Brisbane"
+      ],
+      "correctIndex": 2,
+      "explanation": "Canberra, not Sydney, is Australia's capital city."
+    },
+    {
+      "id": 11,
+      "text": "Which country has the most time zones?",
+      "options": [
+        "Russia",
+        "United States",
+        "France",
+        "China"
+      ],
+      "correctIndex": 2,
+      "explanation": "France has 12 time zones due to its overseas territories."
+    },
+    {
+      "id": 12,
+      "text": "Which African country was formerly known as Abyssinia?",
+      "options": [
+        "Kenya",
+        "Ethiopia",
+        "Sudan",
+        "Somalia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ethiopia was historically referred to as Abyssinia."
+    },
+    {
+      "id": 13,
+      "text": "What is the longest mountain range in the world?",
+      "options": [
+        "Rocky Mountains",
+        "Andes",
+        "Himalayas",
+        "Alps"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Andes stretch about 7,000 km along South America's western coast."
+    },
+    {
+      "id": 14,
+      "text": "Which strait separates Europe and Africa at their closest point?",
+      "options": [
+        "Strait of Hormuz",
+        "Strait of Gibraltar",
+        "Bering Strait",
+        "Strait of Malacca"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Strait of Gibraltar separates Spain and Morocco."
+    },
+    {
+      "id": 15,
+      "text": "Which country has the most natural lakes?",
+      "options": [
+        "United States",
+        "Russia",
+        "Canada",
+        "Finland"
+      ],
+      "correctIndex": 2,
+      "explanation": "Canada contains more lakes than any other country."
+    },
+    {
+      "id": 16,
+      "text": "What is the driest continent on Earth?",
+      "options": [
+        "Africa",
+        "Australia",
+        "Antarctica",
+        "Asia"
+      ],
+      "correctIndex": 2,
+      "explanation": "Antarctica is technically the driest continent, classified as a polar desert."
+    },
+    {
+      "id": 17,
+      "text": "Which country spans both Europe and Asia?",
+      "options": [
+        "Egypt",
+        "Turkey",
+        "Morocco",
+        "Kazakhstan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Turkey straddles both continents via the Bosphorus Strait."
+    },
+    {
+      "id": 18,
+      "text": "What is the capital city of Canada?",
+      "options": [
+        "Toronto",
+        "Vancouver",
+        "Ottawa",
+        "Montreal"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ottawa, not Toronto, serves as Canada's capital."
+    },
+    {
+      "id": 19,
+      "text": "Which sea is the saltiest large body of water in the world?",
+      "options": [
+        "Red Sea",
+        "Dead Sea",
+        "Caspian Sea",
+        "Mediterranean Sea"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Dead Sea's extreme salinity allows people to float easily."
+    },
+    {
+      "id": 20,
+      "text": "Which South American country is named after the equator?",
+      "options": [
+        "Peru",
+        "Colombia",
+        "Ecuador",
+        "Bolivia"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ecuador is Spanish for 'equator', which crosses the country."
+    }
+  ]
+}

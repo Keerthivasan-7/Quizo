@@ -1,0 +1,245 @@
+{
+  "categoryId": "space",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Which planet is known as the Red Planet?",
+      "options": [
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "correctIndex": 1,
+      "explanation": "Iron oxide on its surface gives Mars its reddish color."
+    },
+    {
+      "id": 2,
+      "text": "What is the closest star to Earth?",
+      "options": [
+        "Proxima Centauri",
+        "Alpha Centauri",
+        "The Sun",
+        "Sirius"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Sun is by far the nearest star to Earth."
+    },
+    {
+      "id": 3,
+      "text": "Who was the first person to walk on the Moon?",
+      "options": [
+        "Buzz Aldrin",
+        "Neil Armstrong",
+        "Yuri Gagarin",
+        "John Glenn"
+      ],
+      "correctIndex": 1,
+      "explanation": "Neil Armstrong stepped onto the Moon on July 20, 1969."
+    },
+    {
+      "id": 4,
+      "text": "What galaxy do we live in?",
+      "options": [
+        "Andromeda",
+        "Triangulum",
+        "Milky Way",
+        "Whirlpool"
+      ],
+      "correctIndex": 2,
+      "explanation": "Earth is located in the Milky Way galaxy."
+    },
+    {
+      "id": 5,
+      "text": "Which planet has the most prominent ring system?",
+      "options": [
+        "Uranus",
+        "Neptune",
+        "Saturn",
+        "Jupiter"
+      ],
+      "correctIndex": 2,
+      "explanation": "Saturn's rings, made mostly of ice and rock, are the most visible."
+    },
+    {
+      "id": 6,
+      "text": "What is a light-year a unit of?",
+      "options": [
+        "Time",
+        "Distance",
+        "Speed",
+        "Mass"
+      ],
+      "correctIndex": 1,
+      "explanation": "A light-year measures the distance light travels in one year."
+    },
+    {
+      "id": 7,
+      "text": "Which spacecraft first landed humans on the Moon?",
+      "options": [
+        "Apollo 11",
+        "Apollo 13",
+        "Gemini 8",
+        "Sputnik 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Apollo 11 carried Armstrong and Aldrin to the lunar surface in 1969."
+    },
+    {
+      "id": 8,
+      "text": "What is the largest planet in our solar system?",
+      "options": [
+        "Saturn",
+        "Neptune",
+        "Jupiter",
+        "Earth"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jupiter is the largest planet by both mass and volume."
+    },
+    {
+      "id": 9,
+      "text": "What do we call a collapsed star with extremely strong gravity?",
+      "options": [
+        "White dwarf",
+        "Black hole",
+        "Neutron star",
+        "Red giant"
+      ],
+      "correctIndex": 1,
+      "explanation": "Black holes form when massive stars collapse under their own gravity."
+    },
+    {
+      "id": 10,
+      "text": "Which planet is closest to the Sun?",
+      "options": [
+        "Venus",
+        "Earth",
+        "Mercury",
+        "Mars"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mercury is the innermost planet of the solar system."
+    },
+    {
+      "id": 11,
+      "text": "What is the name of NASA's rover that landed on Mars in 2021?",
+      "options": [
+        "Curiosity",
+        "Perseverance",
+        "Opportunity",
+        "Spirit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Perseverance touched down on Mars in February 2021."
+    },
+    {
+      "id": 12,
+      "text": "What is the term for a star's explosive death?",
+      "options": [
+        "Eclipse",
+        "Supernova",
+        "Solstice",
+        "Meteor shower"
+      ],
+      "correctIndex": 1,
+      "explanation": "A supernova is a powerful explosion marking the end of a massive star's life."
+    },
+    {
+      "id": 13,
+      "text": "Which agency launched the Hubble Space Telescope?",
+      "options": [
+        "ESA",
+        "NASA",
+        "Roscosmos",
+        "ISRO"
+      ],
+      "correctIndex": 1,
+      "explanation": "NASA launched Hubble into orbit in 1990."
+    },
+    {
+      "id": 14,
+      "text": "What is the name of the first artificial satellite launched into space?",
+      "options": [
+        "Explorer 1",
+        "Sputnik 1",
+        "Voyager 1",
+        "Telstar"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Soviet Union launched Sputnik 1 in 1957."
+    },
+    {
+      "id": 15,
+      "text": "How many planets are in our solar system?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "There are eight recognized planets since Pluto was reclassified in 2006."
+    },
+    {
+      "id": 16,
+      "text": "What causes a solar eclipse?",
+      "options": [
+        "Earth blocks the Sun from the Moon",
+        "The Moon passes between Earth and the Sun",
+        "The Sun blocks the Moon",
+        "Clouds cover the Sun"
+      ],
+      "correctIndex": 1,
+      "explanation": "A solar eclipse occurs when the Moon blocks sunlight from reaching Earth."
+    },
+    {
+      "id": 17,
+      "text": "What is the term for the point in an orbit closest to Earth?",
+      "options": [
+        "Apogee",
+        "Perigee",
+        "Zenith",
+        "Nadir"
+      ],
+      "correctIndex": 1,
+      "explanation": "Perigee is the nearest point of an orbiting body to Earth."
+    },
+    {
+      "id": 18,
+      "text": "Which telescope succeeded Hubble, launched in 2021?",
+      "options": [
+        "Kepler",
+        "James Webb Space Telescope",
+        "Spitzer",
+        "Chandra"
+      ],
+      "correctIndex": 1,
+      "explanation": "The James Webb Space Telescope launched in December 2021."
+    },
+    {
+      "id": 19,
+      "text": "What is the outer layer of the Sun called?",
+      "options": [
+        "Core",
+        "Photosphere",
+        "Corona",
+        "Chromosphere"
+      ],
+      "correctIndex": 2,
+      "explanation": "The corona is the Sun's outermost atmospheric layer, visible during eclipses."
+    },
+    {
+      "id": 20,
+      "text": "Which planet is often called Earth's 'twin' due to similar size?",
+      "options": [
+        "Mars",
+        "Venus",
+        "Mercury",
+        "Neptune"
+      ],
+      "correctIndex": 1,
+      "explanation": "Venus is similar in size and mass to Earth, earning the nickname."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "categoryId": "football",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Which country won the first FIFA World Cup in 1930?",
+      "options": [
+        "Brazil",
+        "Uruguay",
+        "Argentina",
+        "Italy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Uruguay hosted and won the inaugural World Cup in 1930."
+    },
+    {
+      "id": 2,
+      "text": "How many players are on a football team on the pitch at once?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each side fields 11 players, including the goalkeeper."
+    },
+    {
+      "id": 3,
+      "text": "Which player has won the most Ballon d'Or awards?",
+      "options": [
+        "Cristiano Ronaldo",
+        "Lionel Messi",
+        "Pel\u00e9",
+        "Diego Maradona"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lionel Messi has won a record eight Ballon d'Or titles."
+    },
+    {
+      "id": 4,
+      "text": "Which country has won the most FIFA World Cups?",
+      "options": [
+        "Germany",
+        "Argentina",
+        "Brazil",
+        "Italy"
+      ],
+      "correctIndex": 2,
+      "explanation": "Brazil has won the World Cup five times."
+    },
+    {
+      "id": 5,
+      "text": "What is awarded for a foul inside the penalty box?",
+      "options": [
+        "Free kick",
+        "Penalty kick",
+        "Corner kick",
+        "Throw-in"
+      ],
+      "correctIndex": 1,
+      "explanation": "A direct foul in the box results in a penalty kick."
+    },
+    {
+      "id": 6,
+      "text": "How long is a standard football match, excluding stoppage time?",
+      "options": [
+        "60 minutes",
+        "80 minutes",
+        "90 minutes",
+        "100 minutes"
+      ],
+      "correctIndex": 2,
+      "explanation": "Matches consist of two 45-minute halves."
+    },
+    {
+      "id": 7,
+      "text": "Which club has won the most UEFA Champions League titles?",
+      "options": [
+        "Barcelona",
+        "AC Milan",
+        "Real Madrid",
+        "Bayern Munich"
+      ],
+      "correctIndex": 2,
+      "explanation": "Real Madrid has won the competition a record 15 times."
+    },
+    {
+      "id": 8,
+      "text": "What color card results in a player being sent off?",
+      "options": [
+        "Yellow",
+        "Red",
+        "Blue",
+        "Green"
+      ],
+      "correctIndex": 1,
+      "explanation": "A red card ejects a player from the match."
+    },
+    {
+      "id": 9,
+      "text": "Which country hosted the 2022 FIFA World Cup?",
+      "options": [
+        "Russia",
+        "Brazil",
+        "Qatar",
+        "USA"
+      ],
+      "correctIndex": 2,
+      "explanation": "Qatar became the first Middle Eastern nation to host the tournament."
+    },
+    {
+      "id": 10,
+      "text": "What is it called when a player scores three goals in one match?",
+      "options": [
+        "Double",
+        "Hat-trick",
+        "Triple crown",
+        "Grand slam"
+      ],
+      "correctIndex": 1,
+      "explanation": "Scoring three goals in a single game is a hat-trick."
+    },
+    {
+      "id": 11,
+      "text": "Which position is primarily responsible for stopping shots on goal?",
+      "options": [
+        "Striker",
+        "Midfielder",
+        "Goalkeeper",
+        "Winger"
+      ],
+      "correctIndex": 2,
+      "explanation": "The goalkeeper defends the goal and is the only player allowed to use hands."
+    },
+    {
+      "id": 12,
+      "text": "What competition is contested annually among European club champions?",
+      "options": [
+        "Copa America",
+        "UEFA Champions League",
+        "Africa Cup of Nations",
+        "Gold Cup"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Champions League features Europe's top club teams each season."
+    },
+    {
+      "id": 13,
+      "text": "Which country's national team is nicknamed the 'Three Lions'?",
+      "options": [
+        "Wales",
+        "Scotland",
+        "England",
+        "Ireland"
+      ],
+      "correctIndex": 2,
+      "explanation": "England's men's national team is known as the Three Lions."
+    },
+    {
+      "id": 14,
+      "text": "How many points are typically awarded for a win in league standings?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Most football leagues award 3 points for a win."
+    },
+    {
+      "id": 15,
+      "text": "What is the offside rule primarily designed to prevent?",
+      "options": [
+        "Time wasting",
+        "Goal hanging near the opponent's goal",
+        "Rough tackles",
+        "Handball"
+      ],
+      "correctIndex": 1,
+      "explanation": "Offside stops attackers from camping behind the last defender."
+    },
+    {
+      "id": 16,
+      "text": "Which tournament is held every four years among European national teams?",
+      "options": [
+        "Copa America",
+        "UEFA European Championship",
+        "World Cup",
+        "Nations League"
+      ],
+      "correctIndex": 1,
+      "explanation": "The UEFA Euro is Europe's premier international tournament."
+    },
+    {
+      "id": 17,
+      "text": "What shape is a standard football pitch?",
+      "options": [
+        "Circle",
+        "Square",
+        "Rectangle",
+        "Oval"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pitches are rectangular, typically around 105m by 68m."
+    },
+    {
+      "id": 18,
+      "text": "Which Argentine player famously scored the 'Hand of God' goal?",
+      "options": [
+        "Lionel Messi",
+        "Diego Maradona",
+        "Gabriel Batistuta",
+        "Sergio Aguero"
+      ],
+      "correctIndex": 1,
+      "explanation": "Maradona scored the controversial handball goal in the 1986 World Cup."
+    },
+    {
+      "id": 19,
+      "text": "What does VAR stand for in modern football?",
+      "options": [
+        "Video Assistant Referee",
+        "Virtual Action Review",
+        "Verified Assistant Rule",
+        "Video Action Recorder"
+      ],
+      "correctIndex": 0,
+      "explanation": "VAR helps referees review key decisions using video replays."
+    },
+    {
+      "id": 20,
+      "text": "Which country won the UEFA Euro 2020 (played in 2021)?",
+      "options": [
+        "England",
+        "Italy",
+        "Spain",
+        "France"
+      ],
+      "correctIndex": 1,
+      "explanation": "Italy defeated England on penalties in the final."
+    }
+  ]
+}

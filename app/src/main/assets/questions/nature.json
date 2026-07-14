@@ -1,0 +1,245 @@
+{
+  "categoryId": "nature",
+  "questions": [
+    {
+      "id": 1,
+      "text": "What is the tallest species of tree in the world?",
+      "options": [
+        "Giant Sequoia",
+        "Coast Redwood",
+        "Douglas Fir",
+        "Baobab"
+      ],
+      "correctIndex": 1,
+      "explanation": "Coast Redwoods can exceed 100 meters in height."
+    },
+    {
+      "id": 2,
+      "text": "Which is the largest mammal on Earth?",
+      "options": [
+        "African Elephant",
+        "Blue Whale",
+        "Giraffe",
+        "Polar Bear"
+      ],
+      "correctIndex": 1,
+      "explanation": "The blue whale is the largest animal ever known to have existed."
+    },
+    {
+      "id": 3,
+      "text": "What do bees primarily collect from flowers to make honey?",
+      "options": [
+        "Pollen",
+        "Nectar",
+        "Sap",
+        "Seeds"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bees collect nectar and convert it into honey."
+    },
+    {
+      "id": 4,
+      "text": "Which bird is known for its inability to fly and lives in Antarctica?",
+      "options": [
+        "Ostrich",
+        "Emu",
+        "Penguin",
+        "Kiwi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Penguins are flightless birds well adapted to swimming."
+    },
+    {
+      "id": 5,
+      "text": "What is a group of lions called?",
+      "options": [
+        "Pack",
+        "Pride",
+        "Herd",
+        "Flock"
+      ],
+      "correctIndex": 1,
+      "explanation": "A group of lions is known as a pride."
+    },
+    {
+      "id": 6,
+      "text": "Which of these animals is a marsupial?",
+      "options": [
+        "Kangaroo",
+        "Elephant",
+        "Dolphin",
+        "Tiger"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kangaroos carry their young in a pouch, a marsupial trait."
+    },
+    {
+      "id": 7,
+      "text": "What is the fastest land animal?",
+      "options": [
+        "Lion",
+        "Cheetah",
+        "Horse",
+        "Greyhound"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cheetahs can reach speeds of up to 100-120 km/h."
+    },
+    {
+      "id": 8,
+      "text": "Which layer of soil is richest in organic material and best for plant growth?",
+      "options": [
+        "Bedrock",
+        "Subsoil",
+        "Topsoil",
+        "Regolith"
+      ],
+      "correctIndex": 2,
+      "explanation": "Topsoil contains the most nutrients and organic matter."
+    },
+    {
+      "id": 9,
+      "text": "What do you call an animal that is active mainly at night?",
+      "options": [
+        "Diurnal",
+        "Nocturnal",
+        "Crepuscular",
+        "Migratory"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nocturnal animals are active during the night."
+    },
+    {
+      "id": 10,
+      "text": "Which gas do animals exhale as a byproduct of respiration?",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Animals exhale carbon dioxide as a respiration byproduct."
+    },
+    {
+      "id": 11,
+      "text": "What is the largest rainforest in the world?",
+      "options": [
+        "Congo Rainforest",
+        "Amazon Rainforest",
+        "Daintree Rainforest",
+        "Southeast Asian Rainforest"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Amazon Rainforest is the largest tropical rainforest on Earth."
+    },
+    {
+      "id": 12,
+      "text": "Which sea creature is known for changing color to camouflage?",
+      "options": [
+        "Starfish",
+        "Octopus",
+        "Jellyfish",
+        "Clownfish"
+      ],
+      "correctIndex": 1,
+      "explanation": "Octopuses can rapidly change skin color and texture."
+    },
+    {
+      "id": 13,
+      "text": "What process do caterpillars undergo to become butterflies?",
+      "options": [
+        "Hibernation",
+        "Metamorphosis",
+        "Molting only",
+        "Pollination"
+      ],
+      "correctIndex": 1,
+      "explanation": "Metamorphosis transforms a caterpillar into a butterfly."
+    },
+    {
+      "id": 14,
+      "text": "Which of these is a decomposer in an ecosystem?",
+      "options": [
+        "Fungi",
+        "Lion",
+        "Eagle",
+        "Deer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fungi break down dead organic matter, recycling nutrients."
+    },
+    {
+      "id": 15,
+      "text": "What is the primary source of energy for most ecosystems?",
+      "options": [
+        "The Moon",
+        "The Sun",
+        "Geothermal heat",
+        "Wind"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sunlight drives photosynthesis, powering most food chains."
+    },
+    {
+      "id": 16,
+      "text": "Which animal is known as the 'King of the Jungle'?",
+      "options": [
+        "Tiger",
+        "Lion",
+        "Elephant",
+        "Gorilla"
+      ],
+      "correctIndex": 1,
+      "explanation": "The lion is popularly called the King of the Jungle, though it lives on savannas."
+    },
+    {
+      "id": 17,
+      "text": "What is the term for animals that migrate to warmer climates in winter?",
+      "options": [
+        "Hibernators",
+        "Migratory animals",
+        "Nocturnal animals",
+        "Aquatic animals"
+      ],
+      "correctIndex": 1,
+      "explanation": "Migratory animals travel seasonally, often to escape cold weather."
+    },
+    {
+      "id": 18,
+      "text": "Which part of a plant conducts photosynthesis?",
+      "options": [
+        "Root",
+        "Stem",
+        "Leaf",
+        "Flower"
+      ],
+      "correctIndex": 2,
+      "explanation": "Leaves contain chlorophyll and are the primary site of photosynthesis."
+    },
+    {
+      "id": 19,
+      "text": "What is coral primarily made of?",
+      "options": [
+        "Plant matter",
+        "Calcium carbonate",
+        "Sand",
+        "Volcanic rock"
+      ],
+      "correctIndex": 1,
+      "explanation": "Coral skeletons are made of calcium carbonate secreted by coral polyps."
+    },
+    {
+      "id": 20,
+      "text": "Which natural disaster is measured using the Richter scale?",
+      "options": [
+        "Hurricane",
+        "Earthquake",
+        "Tornado",
+        "Flood"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Richter scale measures the magnitude of earthquakes."
+    }
+  ]
+}

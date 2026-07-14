@@ -1,0 +1,245 @@
+{
+  "categoryId": "science",
+  "questions": [
+    {
+      "id": 1,
+      "text": "What is the chemical symbol for gold?",
+      "options": [
+        "Au",
+        "Ag",
+        "Gd",
+        "Go"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au comes from the Latin word 'aurum', meaning gold."
+    },
+    {
+      "id": 2,
+      "text": "Which gas do plants primarily absorb for photosynthesis?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Plants use CO2, water, and sunlight to produce glucose and oxygen."
+    },
+    {
+      "id": 3,
+      "text": "What is the powerhouse of the cell?",
+      "options": [
+        "Nucleus",
+        "Ribosome",
+        "Mitochondria",
+        "Golgi apparatus"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mitochondria generate most of the cell's ATP energy."
+    },
+    {
+      "id": 4,
+      "text": "What is the SI unit of electric current?",
+      "options": [
+        "Volt",
+        "Watt",
+        "Ampere",
+        "Ohm"
+      ],
+      "correctIndex": 2,
+      "explanation": "The ampere measures the flow rate of electric charge."
+    },
+    {
+      "id": 5,
+      "text": "Which planet has the most moons confirmed as of 2024?",
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Uranus",
+        "Neptune"
+      ],
+      "correctIndex": 1,
+      "explanation": "Saturn has surpassed Jupiter with over 140 confirmed moons."
+    },
+    {
+      "id": 6,
+      "text": "What type of bond involves the sharing of electron pairs?",
+      "options": [
+        "Ionic bond",
+        "Covalent bond",
+        "Metallic bond",
+        "Hydrogen bond"
+      ],
+      "correctIndex": 1,
+      "explanation": "Covalent bonds form when atoms share electrons."
+    },
+    {
+      "id": 7,
+      "text": "What is the hardest natural substance on Earth?",
+      "options": [
+        "Quartz",
+        "Diamond",
+        "Titanium",
+        "Graphite"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diamond ranks 10 on the Mohs hardness scale."
+    },
+    {
+      "id": 8,
+      "text": "Which blood type is known as the universal donor?",
+      "options": [
+        "A",
+        "B",
+        "AB",
+        "O negative"
+      ],
+      "correctIndex": 3,
+      "explanation": "O negative lacks A, B, and Rh antigens, making it broadly compatible."
+    },
+    {
+      "id": 9,
+      "text": "What force keeps planets in orbit around the sun?",
+      "options": [
+        "Magnetism",
+        "Gravity",
+        "Friction",
+        "Nuclear force"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gravity provides the centripetal pull that keeps planets in orbit."
+    },
+    {
+      "id": 10,
+      "text": "What is the boiling point of water at sea level in Celsius?",
+      "options": [
+        "90\u00b0C",
+        "95\u00b0C",
+        "100\u00b0C",
+        "110\u00b0C"
+      ],
+      "correctIndex": 2,
+      "explanation": "Water boils at 100\u00b0C (212\u00b0F) at standard atmospheric pressure."
+    },
+    {
+      "id": 11,
+      "text": "Which element has the atomic number 1?",
+      "options": [
+        "Helium",
+        "Hydrogen",
+        "Lithium",
+        "Oxygen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hydrogen is the lightest and first element on the periodic table."
+    },
+    {
+      "id": 12,
+      "text": "What part of the human body produces insulin?",
+      "options": [
+        "Liver",
+        "Kidney",
+        "Pancreas",
+        "Spleen"
+      ],
+      "correctIndex": 2,
+      "explanation": "The pancreas secretes insulin to regulate blood sugar."
+    },
+    {
+      "id": 13,
+      "text": "What is the study of fungi called?",
+      "options": [
+        "Botany",
+        "Mycology",
+        "Zoology",
+        "Entomology"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mycology is the branch of biology focused on fungi."
+    },
+    {
+      "id": 14,
+      "text": "Which particle has a negative electric charge?",
+      "options": [
+        "Proton",
+        "Neutron",
+        "Electron",
+        "Positron"
+      ],
+      "correctIndex": 2,
+      "explanation": "Electrons orbit the nucleus and carry a negative charge."
+    },
+    {
+      "id": 15,
+      "text": "What is the process by which water changes to vapor called?",
+      "options": [
+        "Condensation",
+        "Evaporation",
+        "Sublimation",
+        "Precipitation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Evaporation is liquid water turning into water vapor."
+    },
+    {
+      "id": 16,
+      "text": "Which scientist proposed the theory of general relativity?",
+      "options": [
+        "Isaac Newton",
+        "Niels Bohr",
+        "Albert Einstein",
+        "Galileo Galilei"
+      ],
+      "correctIndex": 2,
+      "explanation": "Einstein published general relativity in 1915."
+    },
+    {
+      "id": 17,
+      "text": "What is the main gas found in Earth's atmosphere?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Argon"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nitrogen makes up about 78% of the atmosphere."
+    },
+    {
+      "id": 18,
+      "text": "Which organ is primarily responsible for filtering blood?",
+      "options": [
+        "Heart",
+        "Lungs",
+        "Kidneys",
+        "Stomach"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kidneys filter waste and excess fluid from the blood."
+    },
+    {
+      "id": 19,
+      "text": "What do you call an animal that eats both plants and meat?",
+      "options": [
+        "Herbivore",
+        "Carnivore",
+        "Omnivore",
+        "Detritivore"
+      ],
+      "correctIndex": 2,
+      "explanation": "Omnivores consume both plant and animal matter."
+    },
+    {
+      "id": 20,
+      "text": "What is the speed of light in a vacuum approximately?",
+      "options": [
+        "300,000 km/s",
+        "150,000 km/s",
+        "1,080,000 km/s",
+        "3,000 km/s"
+      ],
+      "correctIndex": 0,
+      "explanation": "Light travels at roughly 299,792 kilometers per second in a vacuum."
+    }
+  ]
+}

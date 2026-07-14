@@ -1,0 +1,245 @@
+{
+  "categoryId": "general_knowledge",
+  "questions": [
+    {
+      "id": 1,
+      "text": "What is the currency used in Japan?",
+      "options": [
+        "Won",
+        "Yuan",
+        "Yen",
+        "Ringgit"
+      ],
+      "correctIndex": 2,
+      "explanation": "Japan's official currency is the yen."
+    },
+    {
+      "id": 2,
+      "text": "Which is the largest organ in the human body?",
+      "options": [
+        "Heart",
+        "Liver",
+        "Skin",
+        "Brain"
+      ],
+      "correctIndex": 2,
+      "explanation": "The skin is the body's largest organ by surface area and weight."
+    },
+    {
+      "id": 3,
+      "text": "How many colors are there in a rainbow?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "A rainbow traditionally has seven colors: red, orange, yellow, green, blue, indigo, violet."
+    },
+    {
+      "id": 4,
+      "text": "What is the national sport of Japan?",
+      "options": [
+        "Judo",
+        "Sumo wrestling",
+        "Karate",
+        "Baseball"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sumo wrestling is recognized as Japan's national sport."
+    },
+    {
+      "id": 5,
+      "text": "Which language has the most native speakers worldwide?",
+      "options": [
+        "English",
+        "Hindi",
+        "Mandarin Chinese",
+        "Spanish"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mandarin Chinese has the largest number of native speakers."
+    },
+    {
+      "id": 6,
+      "text": "What is the tallest building in the world as of the mid-2020s?",
+      "options": [
+        "Shanghai Tower",
+        "Burj Khalifa",
+        "One World Trade Center",
+        "Taipei 101"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Burj Khalifa in Dubai remains the tallest building."
+    },
+    {
+      "id": 7,
+      "text": "How many continents are there on Earth?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "There are seven continents: Africa, Antarctica, Asia, Australia, Europe, North America, South America."
+    },
+    {
+      "id": 8,
+      "text": "Which fruit is known for having its seeds on the outside?",
+      "options": [
+        "Kiwi",
+        "Strawberry",
+        "Blackberry",
+        "Fig"
+      ],
+      "correctIndex": 1,
+      "explanation": "Strawberries are unique for having their seeds embedded on the exterior."
+    },
+    {
+      "id": 9,
+      "text": "What is the most spoken language by total speakers (native + second language)?",
+      "options": [
+        "Mandarin Chinese",
+        "Spanish",
+        "English",
+        "Hindi"
+      ],
+      "correctIndex": 2,
+      "explanation": "English has the largest number of total speakers when including second-language speakers."
+    },
+    {
+      "id": 10,
+      "text": "Which country is famous for inventing pizza?",
+      "options": [
+        "France",
+        "Italy",
+        "Greece",
+        "Spain"
+      ],
+      "correctIndex": 1,
+      "explanation": "Modern pizza originated in Naples, Italy."
+    },
+    {
+      "id": 11,
+      "text": "What is the primary ingredient in traditional guacamole?",
+      "options": [
+        "Tomato",
+        "Avocado",
+        "Onion",
+        "Lime"
+      ],
+      "correctIndex": 1,
+      "explanation": "Avocado is the main ingredient in guacamole."
+    },
+    {
+      "id": 12,
+      "text": "Which is the smallest planet in our solar system?",
+      "options": [
+        "Mars",
+        "Venus",
+        "Mercury",
+        "Pluto"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mercury is the smallest of the eight recognized planets."
+    },
+    {
+      "id": 13,
+      "text": "What is the most widely practiced religion in the world by number of followers?",
+      "options": [
+        "Buddhism",
+        "Christianity",
+        "Islam",
+        "Hinduism"
+      ],
+      "correctIndex": 1,
+      "explanation": "Christianity has the largest number of adherents globally."
+    },
+    {
+      "id": 14,
+      "text": "Which country has the longest coastline in the world?",
+      "options": [
+        "Russia",
+        "Canada",
+        "Indonesia",
+        "Australia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Canada has the longest coastline of any country."
+    },
+    {
+      "id": 15,
+      "text": "What is the boiling point of water in Fahrenheit at sea level?",
+      "options": [
+        "180\u00b0F",
+        "200\u00b0F",
+        "212\u00b0F",
+        "220\u00b0F"
+      ],
+      "correctIndex": 2,
+      "explanation": "Water boils at 212\u00b0F (100\u00b0C) at standard atmospheric pressure."
+    },
+    {
+      "id": 16,
+      "text": "What does 'WWW' stand for?",
+      "options": [
+        "World Wide Web",
+        "World Wide Wire",
+        "Web Wide World",
+        "Wide World Web"
+      ],
+      "correctIndex": 0,
+      "explanation": "WWW stands for the World Wide Web, the system of interlinked web pages."
+    },
+    {
+      "id": 17,
+      "text": "Which country is home to the Great Barrier Reef?",
+      "options": [
+        "Indonesia",
+        "Australia",
+        "Philippines",
+        "Thailand"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Great Barrier Reef lies off the coast of Queensland, Australia."
+    },
+    {
+      "id": 18,
+      "text": "What is the main language spoken in Brazil?",
+      "options": [
+        "Spanish",
+        "Portuguese",
+        "French",
+        "Italian"
+      ],
+      "correctIndex": 1,
+      "explanation": "Brazil's official language is Portuguese, unlike most of Latin America."
+    },
+    {
+      "id": 19,
+      "text": "Which precious metal is measured in troy ounces?",
+      "options": [
+        "Copper",
+        "Gold",
+        "Iron",
+        "Aluminum"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gold and other precious metals are traditionally measured in troy ounces."
+    },
+    {
+      "id": 20,
+      "text": "What is the term for a word that reads the same forwards and backwards?",
+      "options": [
+        "Synonym",
+        "Palindrome",
+        "Acronym",
+        "Homophone"
+      ],
+      "correctIndex": 1,
+      "explanation": "A palindrome, like 'level' or 'radar', reads identically in both directions."
+    }
+  ]
+}
